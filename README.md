@@ -1,2 +1,2 @@
 # sandbox-gtk4
-A C-based GTK4 learning sandbox for exploring GUI development, widgets, layouts, containers, callbacks, event handling, navigation, and CSS styling through practical experiments, in preparation for the GKGDev Core 5 ATU GPA Calculator.
+A hands-on learning and experimentation repository for GTK4 development using C. Focused on understanding GTK4 fundamentals, building graphical user interfaces, exploring widgets, layouts, containers, event handling, callbacks, navigation, and CSS styling. The repository serves as a practical sandbox for developing and testing UI components in preparation for the GKGDev Core 5 ATU GPA Calculator desktop application.
