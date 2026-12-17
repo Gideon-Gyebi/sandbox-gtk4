@@ -7,9 +7,9 @@ static void activate(GtkApplication *app, gpointer user_data)
     GtkWidget *window = gtk_application_window_new(app);
 
     // Configure the window.
-    gtk_window_set_title(GTK_WINDOW(window), "My First GTK4 Application");
+    gtk_window_set_title(GTK_WINDOW(window), "ATU GPA Calculator - Learning Edition");
 
-    gtk_window_set_default_size(GTK_WINDOW(window), 600, 400);
+    gtk_window_set_default_size(GTK_WINDOW(window), 800, 500);
 
     // Display the window.
     gtk_window_present(GTK_WINDOW(window));
@@ -19,7 +19,7 @@ int main(int argc, char *argv[])
 {
     // Create the GTK application.
     GtkApplication *app = gtk_application_new(
-        "com.example.firstgtkapp",
+        "com.gkgdev.learning",
         G_APPLICATION_DEFAULT_FLAGS
     );
 
