@@ -1,0 +1,13 @@
+# Compile and execute the application
+
+- Navigate to your lesson folder:
+cd /path/to/GTK4-Learning/lesson_01
+
+- First, verify that pkg-config can locate GTK4:
+pkg-config --cflags --libs gtk4
+
+- Compile:
+gcc main.c -o first_gtk_app.exe $(pkg-config --cflags --libs gtk4)
+
+- Run:
+./first_gtk_app.exe
