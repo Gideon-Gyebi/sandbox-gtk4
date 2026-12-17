@@ -6,8 +6,11 @@ cd cd ./lesson_01/
 - First, verify that pkg-config can locate GTK4:
 pkg-config --cflags --libs gtk4
 
-- Compile:
+- Compile lesson_01:
 gcc main.c -o first_gtk_app.exe $(pkg-config --cflags --libs gtk4)
 
 - Run:
 ./first_gtk_app.exe
+
+- Compile lesson_02:
+gcc main.c -o lesson2.exe $(pkg-config --cflags --libs gtk4)
